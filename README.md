@@ -7,12 +7,13 @@ that have to survive contact with real wrists.
 
 ## What I'm building
 
-- **LabMemory** *(in development)* — a cross-agent research memory layer:
-  dead-end guard, correction propagation, and handover memos, so one
-  verified memory is shared by every coding agent and mistakes don't repeat.
-  Building it on Meko for ContextCon (Jan 2027); Meko integration
-  smoke-tested with two coding agents (Dec 2026), demo and measurements
-  in progress.
+- **[LabMemory](https://github.com/bulubali/labmemory)** — a cross-agent
+  research memory layer on Meko: dead-end guard, correction propagation,
+  and handover memos, so one verified memory is shared by every coding
+  agent and mistakes don't repeat. Three coding agents (Gemini, DeepSeek,
+  Codex) on two machines ran the same task from one cloud datapack;
+  first-submission rule violations dropped from 5–6 to 0–2 (Dec 2026).
+  Built for ContextCon: Remember Everything (Jan 2027).
 - **[cite-match](https://github.com/bulubali/cite-match)** — fail-closed
   citation matching and document compilation for academic manuscripts:
   safe reference matching, legacy migration, validation reports, and
